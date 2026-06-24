@@ -35,7 +35,7 @@ function finalizarPedido() {
  
     mensagem += `%0ATotal: R$ ${total.toFixed(2)}`;
  
-    window.open(`https://wa.me/5511999999999?text=${mensagem}`, "_blank");
+    window.open(`https://wa.me/5511966477554?text=${mensagem}`, "_blank");
 }
  
  
